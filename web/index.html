@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mental OS</title>
+    <meta
+      name="description"
+      content="Mental OS helps turn a difficult moment into structured emotional insight."
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar" aria-label="主导航">
+        <a class="brand" href="/" aria-label="Mental OS 首页">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>Mental OS</span>
+        </a>
+        <nav class="nav-links" aria-label="产品区域">
+          <a href="#today">Today</a>
+          <a href="#result">Insight</a>
+          <a href="#mirror">Patterns</a>
+          <a href="#safety">Safety</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="entry-space" id="today" aria-labelledby="entry-title">
+          <div class="entry-copy">
+            <p class="overline">Private reflection</p>
+            <h1 id="entry-title">今天，有什么卡在心里？</h1>
+            <p class="subcopy">
+              写下真实发生的片段就好。这里会先做安全分诊，再把事实、感受、想法和行动分开。
+            </p>
+          </div>
+
+          <form class="intake" id="analyze-form">
+            <label class="field-label" for="raw-input">你的困扰</label>
+            <textarea
+              id="raw-input"
+              name="raw_input"
+              minlength="8"
+              maxlength="1200"
+              placeholder="例如：今天在工作里被否定后，我一直在想是不是自己真的不够好……"
+              required
+            ></textarea>
+            <div class="input-footer">
+              <span class="counter" id="input-counter">0 / 1200</span>
+              <button class="primary-action" id="submit-button" type="submit">
+                <span class="button-icon" aria-hidden="true"></span>
+                <span>开始分析</span>
+              </button>
+            </div>
+            <p class="boundary" id="safety">
+              Mental OS 不做医学诊断，也不能替代心理咨询；如果存在即时危险，请优先联系真人支持或当地紧急服务。
+            </p>
+            <p class="form-error" id="form-error" role="alert"></p>
+          </form>
+        </section>
+
+        <section class="analysis-stage" id="result" aria-live="polite" aria-label="分析结果"></section>
+
+        <section class="mirror-stage" id="mirror" aria-labelledby="mirror-title">
+          <div class="mirror-heading">
+            <p class="overline">Self mirror</p>
+            <h2 id="mirror-title">把一次情绪，沉淀成长期画像</h2>
+          </div>
+          <div class="mirror-grid">
+            <article class="mirror-panel visual-panel">
+              <canvas id="reflection-canvas" width="720" height="420" aria-label="情绪曲线视觉化"></canvas>
+            </article>
+            <article class="mirror-panel">
+              <span class="panel-kicker">常见触发</span>
+              <strong>评价、忽视、失控感</strong>
+              <p>每一次记录都会帮助系统更精确地识别重复场景。</p>
+            </article>
+            <article class="mirror-panel">
+              <span class="panel-kicker">核心模式</span>
+              <strong>评价敏感与自我否定循环</strong>
+              <p>模式不是标签，而是下一次更早看见自己的入口。</p>
+            </article>
+            <article class="mirror-panel">
+              <span class="panel-kicker">有效干预</span>
+              <strong>事实/猜测分栏、3 分钟呼气、低门槛行动</strong>
+              <p>只保留真正帮你回到现实的动作。</p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

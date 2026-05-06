@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+server.out.log
+server.err.log
+logs/*.log
+config/model.local.json
+docs/
+skills/
+AGENTS.md
+.idea/

@@ -1,0 +1,23 @@
+﻿{
+    "env":  {
+                "MENTAL_OS_AI_MODE":  "live",
+                "MENTAL_OS_MODEL_PROVIDER":  "anthropic",
+                "ANTHROPIC_AUTH_TOKEN":  "",
+                "ANTHROPIC_BASE_URL":  "https://modelservice.jdcloud.com/coding/anthropic",
+                "ANTHROPIC_DEFAULT_HAIKU_MODEL":  "MiniMax-M2.5",
+                "ANTHROPIC_DEFAULT_OPUS_MODEL":  "GLM-5",
+                "ANTHROPIC_DEFAULT_SONNET_MODEL":  "Kimi-K2.5",
+                "ANTHROPIC_MODEL":  "GLM-5",
+                "ANTHROPIC_REASONING_MODEL":  "GLM-5",
+                "MENTAL_OS_TIMEOUT_SECONDS":  "45",
+                "MENTAL_OS_MAX_RETRIES":  "2",
+                "MENTAL_OS_TEMPERATURE":  "0.2",
+                "MENTAL_OS_MAX_TOKENS":  "1800",
+                "MENTAL_OS_DEBUG_MODEL_OUTPUT":  "true",
+                "MENTAL_OS_MODEL_LOG_PATH":  "logs/model-debug.log"
+            },
+    "model":  "haiku",
+    "permissions":  {
+                        "defaultMode":  "acceptEdits"
+                    }
+}

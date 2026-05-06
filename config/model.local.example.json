@@ -1,0 +1,5 @@
+{
+  "env": {
+    "ANTHROPIC_AUTH_TOKEN": "把你的真实 token 放在 config/model.local.json，不要提交"
+  }
+}
